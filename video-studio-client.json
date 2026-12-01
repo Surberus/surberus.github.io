@@ -2,8 +2,8 @@
   "client_id": "https://surberus.github.io/video-studio-client.json",
   "client_name": "Video Studio",
   "redirect_uris": [
-    "http://localhost:4783/api/mcp/oauth/callback",
-    "http://127.0.0.1:4783/api/mcp/oauth/callback"
+    "http://localhost:4782/api/mcp/oauth/callback",
+    "http://127.0.0.1:4782/api/mcp/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",
